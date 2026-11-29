@@ -1,0 +1,12 @@
+{
+  "CSS": {
+    "original_bytes": 2642,
+    "minificado_bytes": 1902,
+    "reduccion_porcentaje": 28.0
+  },
+  "JavaScript": {
+    "original_bytes": 7512,
+    "minificado_bytes": 5502,
+    "reduccion_porcentaje": 26.8
+  }
+}

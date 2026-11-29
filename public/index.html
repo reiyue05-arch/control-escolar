@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Escolar</title>
+
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>📚 Control Escolar</h1>
+        <p class="subtitulo">
+            Administración de alumnos mediante Google Cloud Firestore
+        </p>
+
+        <div class="formulario">
+
+            <input type="hidden" id="idAlumno">
+
+            <div class="campo">
+                <label for="nombre">Nombre</label>
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingrese el nombre"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="apellidos">Apellidos</label>
+                <input
+                    type="text"
+                    id="apellidos"
+                    placeholder="Ingrese los apellidos"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="edad">Edad</label>
+                <input
+                    type="number"
+                    id="edad"
+                    min="5"
+                    max="100"
+                    placeholder="Edad"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="grado">Grado</label>
+                <input
+                    type="number"
+                    id="grado"
+                    min="1"
+                    max="6"
+                    placeholder="1 - 6"
+                    required>
+            </div>
+
+            <div class="campo">
+                <label for="grupo">Grupo</label>
+                <select id="grupo" required>
+                    <option value="">Seleccione...</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                </select>
+            </div>
+
+            <div class="botones">
+                <button id="btnGuardar">
+                    Guardar Alumno
+                </button>
+
+                <button id="btnActualizar" style="display:none;">
+                    Actualizar Alumno
+                </button>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <h2>Lista de alumnos</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Apellidos</th>
+                    <th>Edad</th>
+                    <th>Grado</th>
+                    <th>Grupo</th>
+                    <th>Acciones</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="listaAlumnos">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script type="module" src="js/app.min.js"></script>
+
+</body>
+</html>
