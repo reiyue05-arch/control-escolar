@@ -96,6 +96,7 @@ button {
 #btnActualizar {
     background: #f59e0b;
     color: white;
+    display: none;
 }
 
 #btnActualizar:hover {
@@ -180,4 +181,19 @@ tbody tr:hover {
         overflow-x: auto;
         white-space: nowrap;
     }
+}
+
+.contenedor > p {
+    margin: 18px 0;
+    line-height: 1.6;
+}
+
+.pie-legal {
+    margin-top: 24px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.pie-legal a {
+    color: #1d4ed8;
 }

@@ -1,3 +1,8 @@
 __pycache__/
 *.zip
 .env
+node_modules/
+
+server-respaldo.cjs
+certs/
+*.key
